@@ -167,7 +167,7 @@ L 1000 1000 /home/lwh/Desktop/.desktop_local /home/lwh/.dot/local_share/applicat
 L 1000 1000 /home/lwh/Desktop/.desktop_flatpak /home/lwh/.local/share/flatpak/exports/share/applications
 L 1000 1000 /home/lwh/Desktop/.bin /home/lwh/.dot/local/bin
 L 1000 1000 /home/lwh/.mozilla/firefox/de7gnyx1.default /run/user/1000/psd/lwh-firefox-de7gnyx1.default
-L 1000 1000 /home/lwh/.mozilla/firefox/nxplkhdt.default-esr-backup/lock 127.0.1.1:+1916
+L 1000 1000 /home/lwh/.mozilla/firefox/nxplkhdt.default-esr-backup/lock 127.0.1.1:+2041
 L 1000 1000 /home/lwh/.mozilla/firefox/nxplkhdt.default-esr /run/user/1000/psd/lwh-firefox-nxplkhdt.default-esr
 L 1000 1000 /home/lwh/Downloads/Download_phone /home/lwh/phone/Download
 L 1000 1000 /home/lwh/Downloads/clipping /home/lwh/Documents/001_lwh/50_inbox/clipping
@@ -199,6 +199,10 @@ L 1000 1000 /home/lwh/git/crawl_burnfit/.venv/lib64 lib
 L 1000 1000 /home/lwh/git/crawl_burnfit/.venv/bin/python3 /usr/bin/python3
 L 1000 1000 /home/lwh/git/crawl_burnfit/.venv/bin/python python3
 L 1000 1000 /home/lwh/git/crawl_burnfit/.venv/bin/python3.13 python3
+L 1000 1000 /home/lwh/git/bsms/.venv/lib64 lib
+L 1000 1000 /home/lwh/git/bsms/.venv/bin/python3 /usr/bin/python3
+L 1000 1000 /home/lwh/git/bsms/.venv/bin/python python3
+L 1000 1000 /home/lwh/git/bsms/.venv/bin/python3.13 python3
 L 1000 1000 /home/lwh/Pictures /home/lwh/phone/Pictures
 L 1000 1000 /home/lwh/Videos /home/lwh/phone/Movies
 L 1000 1000 /home/lwh/Documents /home/lwh/phone/Documents
