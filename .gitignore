@@ -1,3 +1,16 @@
 
 config/rclone/rclone.conf
 local/bin/agy
+
+# Sensitive keys, tokens, and drafts
+config/keepassxc/keepassxc.ini
+config/gsconnect/private.pem
+config/sunshine/credentials/cakey.pem
+config/syncthing/key.pem
+config/syncthing/https-key.pem
+local_share/gnome-remote-desktop/rdp-tls.key
+bash/.android/adbkey
+config/syncthing/config.xml
+local_share/artcraft-launcher/.instance-token
+local_share/jerry/anilist_token.txt
+local_share/Mousepad/autosave-1
