@@ -38,8 +38,8 @@ echo "저장소: $ROOT"
 echo "남길 브랜치: $BRANCH"
 echo "삭제 대상: 과거 커밋, 다른 브랜치, 태그, stash"
 git for-each-ref --format='  %(refname)' refs/heads refs/tags refs/stash
-read -r -p "계속하려면 RESET 을 입력하세요: " answer
-[[ "$answer" == "RESET" ]] || die "취소했습니다."
+#read -r -p "계속하려면 RESET 을 입력하세요: " answer
+#[[ "$answer" == "RESET" ]] || die "취소했습니다."
 
 # ---- 백업 ----
 BACKUP="${ROOT}.git-backup-$(date +%Y%m%d-%H%M%S)"

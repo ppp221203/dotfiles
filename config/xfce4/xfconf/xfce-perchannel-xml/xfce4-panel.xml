@@ -151,11 +151,11 @@
       <property name="profile-shape" type="int" value="2"/>
       <property name="button-single-row" type="bool" value="true"/>
       <property name="recent" type="array">
+        <value type="string" value="syncthing-ui.desktop"/>
+        <value type="string" value="io.github.kolunmi.Bazaar.desktop"/>
         <value type="string" value="io.github.giantpinkrobots.flatsweep.desktop"/>
         <value type="string" value="io.dbeaver.DBeaverCommunity.desktop"/>
-        <value type="string" value="io.github.kolunmi.Bazaar.desktop"/>
         <value type="string" value="color-picker.desktop"/>
-        <value type="string" value="syncthing-ui.desktop"/>
         <value type="string" value="google-chrome.desktop"/>
         <value type="string" value="it.mijorus.gearlever.desktop"/>
         <value type="string" value="nm-connection-editor.desktop"/>
