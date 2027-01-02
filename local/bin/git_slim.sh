@@ -42,9 +42,9 @@ git for-each-ref --format='  %(refname)' refs/heads refs/tags refs/stash
 #[[ "$answer" == "RESET" ]] || die "취소했습니다."
 
 # ---- 백업 ----
-BACKUP="${ROOT}.git-backup-$(date +%Y%m%d-%H%M%S)"
-cp -a .git "$BACKUP"
-echo "백업 완료: $BACKUP"
+#BACKUP="${ROOT}.git-backup-$(date +%Y%m%d-%H%M%S)"
+#cp -a .git "$BACKUP"
+#echo "백업 완료: $BACKUP"
 
 # ---- 현재 커밋의 파일 상태로 부모 없는 새 커밋 생성 ----
 # 작업 폴더와 staging 영역은 건드리지 않음
